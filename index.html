@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>نجم سبورت - انجلترا وكرواتيا</title>
+    
+    <!-- خطوط حديثة -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;500;700;900&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- أيقونات -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- مكتبة HLS -->
+    <script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
+
+    <!-- ملف التنسيقات -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        
+        <!-- الترويسة -->
+        <header class="header">
+            <div class="logo">
+                <i class="fas fa-futbol"></i>
+                <span>نجم <span class="primary-color">سبورت</span></span>
+            </div>
+            <div class="live-badge">
+                <i class="fas fa-circle"></i> مباشر
+            </div>
+        </header>
+
+        <!-- بانر اسم المباراة -->
+        <div class="match-banner">
+            <div class="team">
+                <span class="team-name">انجلترا</span>
+                <i class="fas fa-shield-alt team-icon"></i>
+            </div>
+            <div class="match-vs">
+                <span class="vs-text">VS</span>
+                <span class="match-time">19:00</span>
+            </div>
+            <div class="team">
+                <i class="fas fa-shield-alt team-icon"></i>
+                <span class="team-name">كرواتيا</span>
+            </div>
+        </div>
+
+        <!-- شريط الرعاية المتحرك -->
+        <div class="ticker-container">
+            <div class="ticker-icon"><i class="fas fa-bullhorn"></i></div>
+            <div class="ticker-wrapper">
+                <div class="ticker-text">بث مباشر برعاية شبكة نجم لخدمات الانترنت حضرموت القطن برج القطن الطبي</div>
+            </div>
+        </div>
+
+        <!-- المشغل -->
+        <div class="video-container paused" id="videoContainer">
+            <video id="videoPlayer" playsinline></video>
+            
+            <div class="center-play" id="centerPlayBtn">
+                <i class="fas fa-play-circle"></i>
+            </div>
+
+            <div class="controls">
+                <div class="progress-bar">
+                    <div class="progress-filled"></div>
+                </div>
+                
+                <div class="controls-bottom">
+                    <div class="right-controls">
+                        <button class="btn" id="playPauseBtn"><i class="fas fa-pause"></i></button>
+                        <div class="volume-container">
+                            <button class="btn" id="muteBtn"><i class="fas fa-volume-high"></i></button>
+                            <input type="range" class="volume-slider" id="volumeSlider" min="0" max="1" step="0.05" value="1">
+                        </div>
+                    </div>
+
+                    <div class="left-controls">
+                        <button class="btn" id="settingsBtn"><i class="fas fa-cog"></i></button>
+                        <button class="btn" id="fullscreenBtn"><i class="fas fa-expand"></i></button>
+                    </div>
+                </div>
+
+                <div class="settings-menu" id="settingsMenu">
+                    <div class="menu-title">الجودة (Quality)</div>
+                    <div id="qualityOptions" class="quality-list"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- قسم التواصل -->
+        <div class="contact-section">
+            <h3>للتواصل والاشتراك في الخدمات</h3>
+            <p>شبكة نجم لخدمات الانترنت - حضرموت القطن - برج القطن الطبي</p>
+            <a href="https://wa.me/967779154225" target="_blank" class="contact-btn">
+                <i class="fab fa-whatsapp"></i> تواصل معنا عبر واتساب
+            </a>
+        </div>
+
+    </div>
+
+    <!-- زر واتساب العائم -->
+    <a href="https://wa.me/967779154225" target="_blank" class="whatsapp-float">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- ملف الجافا سكريبت -->
+    <script src="script.js"></script>
+</body>
+</html>
